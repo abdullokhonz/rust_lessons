@@ -1,0 +1,20 @@
+# Rust: игнорируем папки сборки во всех проектах
+**/target/
+
+# JetBrains (RustRover/IntelliJ): папка настроек и файлы проектов
+**/.idea/
+**/*.iml
+**/cmake-build-*/
+
+# Дополнительные служебные папки JetBrains (на всякий случай)
+**/shelf/
+**/workspace.xml
+**/httpRequests/
+**/queries/
+**/dataSources/
+**/dataSources.local.xml
+
+# Общие системные файлы и настройки других редакторов
+**/.vscode/
+**/.DS_Store
+**/.netrw*
